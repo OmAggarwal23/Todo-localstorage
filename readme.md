@@ -1,6 +1,6 @@
 # 📝 Todo List Application
 
-A simple and responsive **Todo List application** built using **HTML, CSS, and Vanilla JavaScript**.  
+A simple and responsive **Todo List application** built using **HTML, CSS, and JavaScript**.  
 This project helps users manage daily tasks efficiently by allowing them to add, mark, and delete todos.
 
 ---
